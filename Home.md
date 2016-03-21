@@ -78,7 +78,7 @@ IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
 
 * やること説明
 * 以下ページを参考に流れ確認
-    * <a href="https://github.com/1ft-seabass/milkcocoa_meetup_vol9_littlebits/wiki/LittleBitsArduinoModuleInstall" title="LittleBitsArduinoModuleInstall · 1ft-seabass/milkcocoa_meetup_vol9_littlebits Wiki" target="_blank">Arduinoモジュールへのコード反映の仕方/a>
+    * <a href="https://github.com/1ft-seabass/milkcocoa_meetup_vol9_littlebits/wiki/LittleBitsArduinoModuleInstall" title="LittleBitsArduinoModuleInstall · 1ft-seabass/milkcocoa_meetup_vol9_littlebits Wiki" target="_blank">Arduinoモジュールへのコード反映の仕方</a>
 * littleBitsをつなぐ
 * littleBitsのArduinoモジュールを認識して確認
 * プログラムを書き込んでみる
