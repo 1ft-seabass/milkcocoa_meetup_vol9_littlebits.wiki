@@ -16,22 +16,31 @@ IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
     * 参加者PCでArduinoモジュールとlittleBitsであそんでみる。
 * 20:15 - 20:45 (30min)
     * 参加者PCでNodeJS(serial-port)でMilkcocoaを連携してみる。
-* 20:45 - 20:15 (30min)
+* 20:45 - 21:10 (30min)
     * Milkcocoaに（Heroku経由で）IFTTTとやりとりしてみる。
+* 21:10 - 21:15 (5min)
+    * まとめ
 
 # 0.ハンズオンの流れ説明
 
 ```19:40 - 19:45 (5min)```
 
 * 流れ説明
+* 購入？
 * 今回のソースダウンロードして準備
+    * ダウンロード場所はデスクトップで
     * <a href="https://github.com/1ft-seabass/heroku-milkcocoa-api" title="1ft-seabass/heroku-milkcocoa-api: heroku-milkcocoa-api" target="_blank">1ft-seabass/heroku-milkcocoa-api: heroku-milkcocoa-api</a>
     * zipダウンロードでOK
+* ターミナル起動
+    * フォルダまで移動
+    * node -v
+    * npm -v
 
 # 1.littleBitsであそんでみる。
 
 ```19:45 - 19:55 (10min)```
 
+* やること説明
 * ARDUINO CODING KITを開けてみる
 * つなげてみる
 * パーツ説明
@@ -41,18 +50,60 @@ IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
 
 ```19:55 - 20:15 (20min)```
 
-* 流れ確認
+* やること説明
+* 以下ページを参考に流れ確認
     * [Arduinoモジュールへのコード反映の仕方](LittleBitsArduinoModuleInstall)
-* ArduinoをUSB接続
-* ダウンロードソース
-    * arduino/SimpleBlink/SimpleBlink.inoをオープン
-* Arduino
-
+* littleBitsをつなぐ
+* littleBitsのArduinoモジュールを認識して確認
+* プログラムを書き込んでみる
+    * ダウンロードソースSimpleBlinkを使います
+        * arduino/SimpleBlink/SimpleBlink.inoをオープン
+* 検証をします
+* いよいよArduinoモジュールに書き込みます
+* うまくいくはず
 
 # 3.参加者PCでNodeJS(serial-port)でMilkcocoaを連携してみる。
 
 ```20:15 - 20:45 (30min)```
 
+* やること説明
+* ダウンロードソースMilkcocoaMeetupVol9LittleBitsをArduinoモジュールに書き込む
+    * arduino/MilkcocoaMeetupVol9LittleBits/MilkcocoaMeetupVol9LittleBits.ino
+    * シリアルモニタで動作確認
+* NodeJS起動確認
+    * ターミナル起動
+    * ダウンロードしたフォルダに移動
+    * pwdで現在位置確認
+* npmインストール
+    * npm install
+    * （Windows7機はserialportライブラリがうまく入らないかも）
+* サンプル起動して試す
+    * serialport.js起動
+        * ```node serialport.js```
+* いよいよMilkcocoaに接続
+    * Milkcocoaのアプリ取得
+    * MILKCOCOA_APP_IDを編集
+    * index.js起動
+        * ```node index.js```
+
 # 4.Milkcocoaに（Heroku経由で）IFTTTとやりとりしてみる。
 
-```20:45 - 20:15 (30min)```
+```20:45 - 21:10 (25min)```
+
+* やること説明
+    * IFTTTの話
+    * 今回のしくみ
+* 私のMilkcocoaサーバーに振り向ける
+   * APP ID:（当日お伝えします）
+* デモ
+
+# 5.まとめ(5min)
+
+* まとめ
+
+# 復習記事
+
+* littleBits Arduinoモジュールの使い方
+    * 近々、LIG DevRel記事に載ります
+* <a href="http://www.1ft-seabass.jp/memo/2015/09/04/littlebits-arduino-module-my-rule/" title="そろそろlittleBits Arduinoモジュール使用時のルールを決めて使いやすくしておくメモ – 1ft-seabass.jp.MEMO" target="_blank">そろそろlittleBits Arduinoモジュール使用時のルールを決めて使いやすくしておくメモ – 1ft-seabass.jp.MEMO</a>
+* <a href="http://www.1ft-seabass.jp/memo/2015/09/05/littlebits-arduino-node-serialport/" title="入出力を整えたlittleBits ArduinoモジュールとNodeJS(node-serialport)で連携するメモ – 1ft-seabass.jp.MEMO" target="_blank">入出力を整えたlittleBits ArduinoモジュールとNodeJS(node-serialport)で連携するメモ – 1ft-seabass.jp.MEMO</a>
