@@ -14,7 +14,7 @@ IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
 * 事前にインストールお願いします
     * <a href="https://nodejs.org/en/" title="Node.js" target="_blank">Node.js</a>(v4.0)
     * <a href="https://www.arduino.cc/en/Main/Software" title="Arduino - Software" target="_blank">Arduino - Software</a>(最新1.6.8 or 1.6.7)
-* 当日時間取りますが、できれば以下もダウンロードお願いします。
+* 当日時間取りますが、できれば以下教材ソースもダウンロードお願いします。
     * <a href="https://github.com/1ft-seabass/milkcocoa_meetup_vol9_littlebits" title="1ft-seabass/milkcocoa_meetup_vol9_littlebits: milkcocoa_meetup_vol9_littlebits" target="_blank">1ft-seabass/milkcocoa_meetup_vol9_littlebits: milkcocoa_meetup_vol9_littlebits</a>
 
 # はじめるとき
@@ -22,6 +22,12 @@ IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
 * ノートPCがある
 * ノートPCがネットワークにつながっている
 * 「事前におねがいしたいこと」が終わっている
+    * Milkcocoaアカウント作成済み
+    * Milkcocoaアプリを1つ作成済み
+    * NodeJS・Arduino IDEインストール済み
+    * 教材ソースもダウンロード済み
+        * 教材ソースはダウンロード場所はデスクトップで
+        * 教材ソースはGithubよりzipダウンロードでOK
 
 # ハンズオン時間割 19:40 - 21:15 (1h 35min)
 
@@ -44,10 +50,10 @@ IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
 
 * 流れ説明
 * 購入？
-* 今回のソースダウンロードして準備
+* 今回の教材ソースダウンロードして準備
     * ダウンロード場所はデスクトップで
-    * <a href="https://github.com/1ft-seabass/milkcocoa_meetup_vol9_littlebits" title="1ft-seabass/milkcocoa_meetup_vol9_littlebits: milkcocoa_meetup_vol9_littlebits" target="_blank">1ft-seabass/milkcocoa_meetup_vol9_littlebits: milkcocoa_meetup_vol9_littlebits</a>
     * zipダウンロードでOK
+    * <a href="https://github.com/1ft-seabass/milkcocoa_meetup_vol9_littlebits" title="1ft-seabass/milkcocoa_meetup_vol9_littlebits: milkcocoa_meetup_vol9_littlebits" target="_blank">1ft-seabass/milkcocoa_meetup_vol9_littlebits: milkcocoa_meetup_vol9_littlebits</a>
 * ターミナル起動
     * フォルダまで移動
     * node -v
