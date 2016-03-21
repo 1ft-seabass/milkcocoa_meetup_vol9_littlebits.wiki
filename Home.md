@@ -1,6 +1,6 @@
 IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
 
-# 事前共有資料
+# 事前におねがいしたいこと
 
 * ノートPC必須です。
     * Windows
@@ -11,6 +11,12 @@ IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
     * <a href="https://www.arduino.cc/en/Main/Software" title="Arduino - Software" target="_blank">Arduino - Software</a>(最新1.6.8 or 1.6.7)
 * 当日時間取りますが、できれば以下もダウンロードお願いします。
     * <a href="https://github.com/1ft-seabass/milkcocoa_meetup_vol9_littlebits" title="1ft-seabass/milkcocoa_meetup_vol9_littlebits: milkcocoa_meetup_vol9_littlebits" target="_blank">1ft-seabass/milkcocoa_meetup_vol9_littlebits: milkcocoa_meetup_vol9_littlebits</a>
+
+# はじめるとき
+
+* ノートPCがある
+* ノートPCがネットワークにつながっている
+* 「事前におねがいしたいこと」が終わっている
 
 # ハンズオン時間割 19:40 - 21:15 (1h 35min)
 
