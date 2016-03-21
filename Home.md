@@ -15,7 +15,9 @@ IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
     * <a href="https://nodejs.org/en/" title="Node.js" target="_blank">Node.js</a>(v4.0)
     * <a href="https://www.arduino.cc/en/Main/Software" title="Arduino - Software" target="_blank">Arduino - Software</a>(最新1.6.8 or 1.6.7)
 * 当日時間取りますが、できれば以下教材ソースもダウンロードお願いします。
-    * <a href="https://github.com/1ft-seabass/milkcocoa_meetup_vol9_littlebits" title="1ft-seabass/milkcocoa_meetup_vol9_littlebits: milkcocoa_meetup_vol9_littlebits" target="_blank">1ft-seabass/milkcocoa_meetup_vol9_littlebits: milkcocoa_meetup_vol9_littlebits</a>
+    * 教材ソースはダウンロード場所はデスクトップで
+    * 教材ソースはGithubよりzipダウンロードでOK
+    * ダウンロード先：<a href="https://github.com/1ft-seabass/milkcocoa_meetup_vol9_littlebits" title="1ft-seabass/milkcocoa_meetup_vol9_littlebits: milkcocoa_meetup_vol9_littlebits" target="_blank">1ft-seabass/milkcocoa_meetup_vol9_littlebits: milkcocoa_meetup_vol9_littlebits</a>
 
 # はじめるとき
 
