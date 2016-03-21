@@ -21,6 +21,9 @@ IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
 
 ```19:40 - 19:45 (5min)```
 
+* 今回のソースダウンロード
+    * <a href="https://github.com/1ft-seabass/heroku-milkcocoa-api" title="1ft-seabass/heroku-milkcocoa-api: heroku-milkcocoa-api" target="_blank">1ft-seabass/heroku-milkcocoa-api: heroku-milkcocoa-api</a>
+
 # 1.littleBitsであそんでみる。
 
 ```19:45 - 19:55 (10min)```
@@ -28,7 +31,7 @@ IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
 * ARDUINO CODING KITを開けてみる
 * つなげてみる
 * パーツ説明
-* 
+* つなぎ替えて遊んであそんでみる
 
 # 2.参加者PCでArduinoモジュールとlittleBitsであそんでみる。
 
