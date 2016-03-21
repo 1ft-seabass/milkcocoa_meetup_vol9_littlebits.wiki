@@ -1,13 +1,43 @@
-# IoT初心者向けハンズオン！ Milkcocoa Meetup vol 9
+IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
 
-## ハンズオン時間割（19:40 - 21:15）
-
-* 【10分】littleBitsであそんでみる!!!
-* 【20分】参加者PCでArduinoモジュールとlittleBitsであそんでみる。（ソースコードは提供する予定）
-* 【30分】参加者PCでNodeJS(serial-port)でmilkcocoaを連携して楽しむ。（ソースコードは提供する予定）
-* 【30分】milkcocoaに（Heroku経由で）IFTTTとやりとりする。Twitterやメール連携をしてみる。
-* 【15分】予備時間
-
-# 
+# 事前共有資料
 
 * [Arduinoインストール方法](LittleBitsArduinoModuleInstall)
+
+# ハンズオン時間割 19:40 - 21:15 (1h 35min)
+
+* 19:40 - 19:45 (5min)
+    * ハンズオンの流れ説明
+* 19:45 - 19:55 (10min)
+    * littleBitsであそんでみる。
+* 19:55 - 20:15 (20min)
+    * 参加者PCでArduinoモジュールとlittleBitsであそんでみる。
+* 20:15 - 20:45 (30min)
+    * 参加者PCでNodeJS(serial-port)でMilkcocoaを連携してみる。
+* 20:45 - 20:15 (30min)
+    * Milkcocoaに（Heroku経由で）IFTTTとやりとりしてみる。
+
+# 0.ハンズオンの流れ説明
+
+```19:40 - 19:45 (5min)```
+
+# 1.littleBitsであそんでみる。
+
+```19:45 - 19:55 (10min)```
+
+* ARDUINO CODING KITを開けてみる
+* つなげてみる
+* パーツ説明
+* 
+
+# 2.参加者PCでArduinoモジュールとlittleBitsであそんでみる。
+
+```19:55 - 20:15 (20min)```
+
+# 3.参加者PCでNodeJS(serial-port)でMilkcocoaを連携してみる。
+
+```20:15 - 20:45 (30min)```
+
+# 4.Milkcocoaに（Heroku経由で）IFTTTとやりとりしてみる。
+
+```20:45 - 20:15 (30min)```
