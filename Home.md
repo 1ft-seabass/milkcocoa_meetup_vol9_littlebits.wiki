@@ -69,7 +69,8 @@ IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
 * やること説明
 * ARDUINO CODING KITを開けてみる
 * つなげてみる
-* パーツ説明
+    * USBPOWER + BUTTON + BARGRAPH
+* パーツ説明もろもろ
 * つなぎ替えて遊んであそんでみる
 
 # 2.参加者PCでArduinoモジュールとlittleBitsであそんでみる。
@@ -87,6 +88,7 @@ IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
 * 検証をします
 * いよいよArduinoモジュールに書き込みます
 * うまくいくはず
+    * 点滅します
 
 # 3.参加者PCでNodeJS(serial-port)でMilkcocoaを連携してみる。
 
@@ -106,11 +108,15 @@ IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
 * サンプル起動して試す
     * serialport.js起動
         * ```node serialport.js```
+* うまくいくはず
+    * カチカチとボタンを押すとターミナルが反応するはず
 * いよいよMilkcocoaに接続
     * Milkcocoaのアプリ取得
     * MILKCOCOA_APP_IDを編集
     * index.js起動
         * ```node index.js```
+* うまくいくはず
+    * カチカチとボタンを押すとMilkcocoaに記録されるはず
 
 # 4.Milkcocoaに（Heroku経由で）IFTTTとやりとりしてみる。
 
