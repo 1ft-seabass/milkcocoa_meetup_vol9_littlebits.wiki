@@ -29,7 +29,7 @@ IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
 * 購入？
 * 今回のソースダウンロードして準備
     * ダウンロード場所はデスクトップで
-    * <a href="https://github.com/1ft-seabass/heroku-milkcocoa-api" title="1ft-seabass/heroku-milkcocoa-api: heroku-milkcocoa-api" target="_blank">1ft-seabass/heroku-milkcocoa-api: heroku-milkcocoa-api</a>
+    * <a href="https://github.com/1ft-seabass/milkcocoa_meetup_vol9_littlebits" title="1ft-seabass/milkcocoa_meetup_vol9_littlebits: milkcocoa_meetup_vol9_littlebits" target="_blank">1ft-seabass/milkcocoa_meetup_vol9_littlebits: milkcocoa_meetup_vol9_littlebits</a>
     * zipダウンロードでOK
 * ターミナル起動
     * フォルダまで移動
