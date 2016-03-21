@@ -2,6 +2,10 @@ IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
 
 # 事前共有資料
 
+* ノートPC必須です。
+    * Windows
+        * Windows8以上
+    * Mac
 * 事前にインストールお願いします！
     * <a href="https://nodejs.org/en/" title="Node.js" target="_blank">Node.js</a>(v4.0)
     * <a href="https://www.arduino.cc/en/Main/Software" title="Arduino - Software" target="_blank">Arduino - Software</a>(最新1.6.8 or 1.6.7)
