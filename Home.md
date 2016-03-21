@@ -8,7 +8,7 @@ IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
         * （Windows7機はserialportライブラリがうまく入らないかも）
     * Mac
 * Milkcocoaアカウント作成お願いします
-    * <a href="https://mlkcca.com/" title="Milkcocoa | リアルタイムアプリ・IoTやるならMilkcocoa" target="_blank">Milkcocoa | リアルタイムアプリ・IoTやるならMilkcocoa</a> からアカウント作成お願いします。
+    * <a href="https://mlkcca.com/" title="Milkcocoa | リアルタイムアプリ・IoTやるならMilkcocoa" target="_blank">Milkcocoa</a> からアカウント作成お願いします。
     * 当日接続してみるのでアプリをひとつ作っていただけたら。
         * 参考：<a href="https://mlkcca.com/tutorial/page2.html" title="Tutorial | Milkcocoa" target="_blank">Tutorial | Milkcocoa 「Milkcocoaを使う準備をする」</a>
 * 事前にインストールお願いします
