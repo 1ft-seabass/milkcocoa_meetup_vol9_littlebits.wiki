@@ -79,13 +79,13 @@ IoT初心者向けハンズオン！ Milkcocoa Meetup vol.9
 
 ```19:55 - 20:15 (20min)```
 
-![image_20160323_161158_3.png](https://qiita-image-store.s3.amazonaws.com/0/56170/72faf728-ce7f-3822-5589-ecce1241c817.png)
+![image_20160323_161158_4.png](https://qiita-image-store.s3.amazonaws.com/0/56170/25abcbe5-9d77-96ba-50a5-1af34efca785.png)
 
 * やること説明
 * 以下ページを参考に流れ確認
     * <a href="https://github.com/1ft-seabass/milkcocoa_meetup_vol9_littlebits/wiki/LittleBitsArduinoModuleInstall" title="LittleBitsArduinoModuleInstall · 1ft-seabass/milkcocoa_meetup_vol9_littlebits Wiki" target="_blank">Arduinoモジュールへのコード反映の仕方</a>
 * littleBitsをつなぐ
-    * ![image_20160323_161158_4.png](https://qiita-image-store.s3.amazonaws.com/0/56170/25abcbe5-9d77-96ba-50a5-1af34efca785.png)
+    * ![image_20160323_161158_3.png](https://qiita-image-store.s3.amazonaws.com/0/56170/72faf728-ce7f-3822-5589-ecce1241c817.png)
 * littleBitsのArduinoモジュールを認識して確認
 * プログラムを書き込んでみる
     * ダウンロードソースSimpleBlinkを使います
